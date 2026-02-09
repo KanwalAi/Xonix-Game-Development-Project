@@ -1,0 +1,3 @@
+/home/programmer/Desktop/PFProject/build/CMakeFiles/xonix.dir
+/home/programmer/Desktop/PFProject/build/CMakeFiles/edit_cache.dir
+/home/programmer/Desktop/PFProject/build/CMakeFiles/rebuild_cache.dir

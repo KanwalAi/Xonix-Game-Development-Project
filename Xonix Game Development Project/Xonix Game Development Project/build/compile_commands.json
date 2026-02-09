@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/main.o -c /home/programmer/Desktop/PFProject/main.cpp",
+  "file": "/home/programmer/Desktop/PFProject/main.cpp"
+},
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/one_player_mode.o -c /home/programmer/Desktop/PFProject/one_player_mode.cpp",
+  "file": "/home/programmer/Desktop/PFProject/one_player_mode.cpp"
+},
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/two_player_mode.o -c /home/programmer/Desktop/PFProject/two_player_mode.cpp",
+  "file": "/home/programmer/Desktop/PFProject/two_player_mode.cpp"
+},
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/Globals.o -c /home/programmer/Desktop/PFProject/Globals.cpp",
+  "file": "/home/programmer/Desktop/PFProject/Globals.cpp"
+},
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/one_player_continues_mode.o -c /home/programmer/Desktop/PFProject/one_player_continues_mode.cpp",
+  "file": "/home/programmer/Desktop/PFProject/one_player_continues_mode.cpp"
+},
+{
+  "directory": "/home/programmer/Desktop/PFProject/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/xonix.dir/two_player_continues_mode.o -c /home/programmer/Desktop/PFProject/two_player_continues_mode.cpp",
+  "file": "/home/programmer/Desktop/PFProject/two_player_continues_mode.cpp"
+}
+]
